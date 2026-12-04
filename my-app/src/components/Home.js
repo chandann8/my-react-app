@@ -21,7 +21,7 @@ export default function Home({ darkMode, showAlert }) {
             This is a static JSX component styled with Bootstrap CDN classes.
           </p>
 
-          <button
+          <buttong
             type="button"
             className="btn btn-primary"
             onClick={() => setShowForm(!showForm)}
@@ -29,7 +29,7 @@ export default function Home({ darkMode, showAlert }) {
             aria-controls="homeTextForm"
           >
             {showForm ? 'Hide Form' : 'Learn More'}
-          </button>
+          </buttong>
         </div>
       </div>
 
